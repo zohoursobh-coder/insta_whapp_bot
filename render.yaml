@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: telegram-multi-channel-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot.py
+    envVars:
+      - key: BOT_TOKEN
+        value: 8432224612:AAFk0yei5TpSitXTRl7IIvWO-9qy5-WM-e8
+      
+      # کاربر الف و کانال مربوطه
+      - key: USER_A_ID
+        value: "15636565"
+      - key: CHANNEL_A_ID
+        value: " -1003224417723"
+      
+      # کاربر ب و کانال مربوطه
+      - key: USER_B_ID
+        value: "44308870"
+      - key: CHANNEL_B_ID
+        value: "-1003042455053"
+     
